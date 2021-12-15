@@ -27,27 +27,4 @@
 ## 7. 라벨링
 
 <span style='background-color: #fff5b1'>노란형광펜</span>
-<span style="color: #2D3748; background-color:#0075ca;"> ㅁ</span>
-<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
-<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
-<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
-<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
-<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
-<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
-<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
-<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
-<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
-<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
 
-- #0075ca 문서
-- #a2eeef 구현
-- #e99695 프론트엔드
-- #64EB8A 백엔드
-- #e4e669 리팩토링
-- #d73a4a 버그
-- #456356 세팅
-- #ABB3F9 학습
-- #E0540E 디자인
-- #BB7423 테스트
-- #B6F10B 스타일
-- #393221 오류수정
