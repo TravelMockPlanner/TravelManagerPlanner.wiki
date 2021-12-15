@@ -40,7 +40,6 @@
 ![#BB7423](https://via.placeholder.com/15/BB7423/000000?text=+) 테스트  
 ![#B6F10B](https://via.placeholder.com/15/B6F10B/000000?text=+) 스타일  
 ![#393221](https://via.placeholder.com/15/393221/000000?text=+) 오류수정
-
 ![#99D48F](https://via.placeholder.com/15/99D48F/000000?text=+) chore
 
 </blockquote>
