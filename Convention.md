@@ -28,20 +28,18 @@
 
 <blockquote>
 
-> ![#0075ca](https://via.placeholder.com/15/0075ca/000000?text=+) 문서  
-> ![#a2eeef](https://via.placeholder.com/15/a2eeef/000000?text=+) 구현   
-> ![#e99695](https://via.placeholder.com/15/e99695/000000?text=+) 프론트엔드  
-> ![#64EB8A](https://via.placeholder.com/15/64EB8A/000000?text=+) 백엔드  
-> ![#e4e669](https://via.placeholder.com/15/e4e669/000000?text=+) 리팩토링  
-> ![#d73a4a](https://via.placeholder.com/15/d73a4a/000000?text=+) 버그   
-> ![#456356](https://via.placeholder.com/15/456356/000000?text=+) 세팅  
-> ![#ABB3F9](https://via.placeholder.com/15/ABB3F9/000000?text=+) 학습  
-> ![#E0540E](https://via.placeholder.com/15/E0540E/000000?text=+) 디자인  
-> ![#BB7423](https://via.placeholder.com/15/BB7423/000000?text=+) 테스트  
-> ![#B6F10B](https://via.placeholder.com/15/B6F10B/000000?text=+) 스타일  
-> ![#393221](https://via.placeholder.com/15/393221/000000?text=+) 오류수정
-> ![#99D48F](https://via.placeholder.com/15/99D48F/000000?text=+) chore
+![#0075ca](https://via.placeholder.com/15/0075ca/000000?text=+) 문서  
+![#a2eeef](https://via.placeholder.com/15/a2eeef/000000?text=+) 구현   
+![#e99695](https://via.placeholder.com/15/e99695/000000?text=+) 프론트엔드  
+![#64EB8A](https://via.placeholder.com/15/64EB8A/000000?text=+) 백엔드  
+![#e4e669](https://via.placeholder.com/15/e4e669/000000?text=+) 리팩토링  
+![#d73a4a](https://via.placeholder.com/15/d73a4a/000000?text=+) 버그   
+![#456356](https://via.placeholder.com/15/456356/000000?text=+) 세팅  
+![#ABB3F9](https://via.placeholder.com/15/ABB3F9/000000?text=+) 학습  
+![#E0540E](https://via.placeholder.com/15/E0540E/000000?text=+) 디자인  
+![#BB7423](https://via.placeholder.com/15/BB7423/000000?text=+) 테스트  
+![#B6F10B](https://via.placeholder.com/15/B6F10B/000000?text=+) 스타일  
+![#393221](https://via.placeholder.com/15/393221/000000?text=+) 오류수정
+![#99D48F](https://via.placeholder.com/15/99D48F/000000?text=+) chore
 
 </blockquote>
-
-99D48F
