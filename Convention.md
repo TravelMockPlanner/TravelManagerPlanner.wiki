@@ -26,5 +26,7 @@
 
 ## 7. 라벨링
 
+<div>
 <span style='background-color: #fff5b1'>노란형광펜</span>
+</div>
 
