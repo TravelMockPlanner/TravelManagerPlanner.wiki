@@ -1,6 +1,6 @@
 # 여행 계획 목업 TMP (Travel Mock Planner) 
 
-> TMP 팀의 Wiki입니다 🤓
+> TMP 팀의 Wiki입니다 🤓 <br>
 > 질문, 피드백 환영합니다 👍
 
 # 팀원 소개
