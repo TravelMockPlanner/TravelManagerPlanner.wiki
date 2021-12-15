@@ -26,7 +26,5 @@
 
 ## 7. 라벨링
 
-<div>
-<span style='background-color: #fff5b1'>노란형광펜</span>
-</div>
+일반 영역 <span class="evidence">형광펜이 칠해지는 영역</span> 일반 영역
 
