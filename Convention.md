@@ -27,6 +27,7 @@
 ## 7. 라벨링
 
 <blockquote>
+
 > ![#0075ca](https://via.placeholder.com/15/0075ca/000000?text=+) 문서  
 > ![#a2eeef](https://via.placeholder.com/15/a2eeef/000000?text=+) 구현   
 > ![#e99695](https://via.placeholder.com/15/e99695/000000?text=+) 프론트엔드  
@@ -40,6 +41,7 @@
 > ![#B6F10B](https://via.placeholder.com/15/B6F10B/000000?text=+) 스타일  
 > ![#393221](https://via.placeholder.com/15/393221/000000?text=+) 오류수정
 > ![#99D48F](https://via.placeholder.com/15/99D48F/000000?text=+) chore
+
 </blockquote>
 
 99D48F
