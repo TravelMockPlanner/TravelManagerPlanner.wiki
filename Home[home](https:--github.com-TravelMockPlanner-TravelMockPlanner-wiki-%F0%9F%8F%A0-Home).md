@@ -1,1 +1,0 @@
-Home[home](https://github.com/TravelMockPlanner/TravelMockPlanner/wiki/%F0%9F%8F%A0-Home)
