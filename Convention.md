@@ -25,6 +25,18 @@
 - `e.g. feat/#237`
 
 ## 7. 라벨링
+<span style="color: #2D3748; background-color:#0075ca;">   </span>
+<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
+<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
+<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
+<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
+<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
+<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
+<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
+<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
+<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
+<span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
+
 - #0075ca 문서
 - #a2eeef 구현
 - #e99695 프론트엔드
