@@ -15,3 +15,4 @@
 ### 🗓 데일리 캘린더
 |Week|월|화|수|목|금|
 |---|---|---|---|---|---|
+1|[10/25](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day1)|[10/26](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day2)|[10/27](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day3)|[10/28](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day4)|[10/29](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day5)|
