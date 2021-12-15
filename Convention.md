@@ -26,6 +26,7 @@
 
 ## 7. 라벨링
 
+<span style='background-color: #fff5b1'>노란형광펜</span>
 <span style="color: #2D3748; background-color:#0075ca;"> ㅁ</span>
 <span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
 <span style="color: #2D3748; background-color:#fff5b1;"> Strong</span>
