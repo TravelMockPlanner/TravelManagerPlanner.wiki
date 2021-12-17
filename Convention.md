@@ -50,7 +50,7 @@
 #   Feat    : 새로운 기능 추가
 #   Fix     : 버그 수정
 #   Style   : 코드 의미에 영향을 주지 않는 변경사항 (세미콜론, 줄 간격 등등)
-#   Design  : HTML, CSS, UI 수정
+#   Design  : Storyboard, UI 수정
 #   Refactor: 코드 리팩토링
 #   Test    : 모든 테스트 작업
 #   Docs    : 문서 추가 및 수정
