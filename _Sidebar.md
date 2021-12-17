@@ -9,7 +9,7 @@
 
 ### 🤝 Rules
 - [그라운드 룰]() ⛳️
-- [컨벤션]() 📐
+- [컨벤션](https://github.com/TravelMockPlanner/TravelMockPlanner/wiki/Convention) 📐
 - [개발 문화]() 🗣
 - [테스트]()🧑‍🔬
 
