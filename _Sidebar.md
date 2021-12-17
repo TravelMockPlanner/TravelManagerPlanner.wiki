@@ -5,7 +5,7 @@
 - [디자인](https://ovenapp.io/project/QGyuMbmzMUu3tdLfdhRGcc6fnHiwDMcw#OsR1p) 🎨
 - [API]() 🔗
 - [유스케이스]() 💡
-- [ERD]() 🧩
+- [ERD](https://github.com/TravelMockPlanner/TravelMockPlanner/wiki/ERD) 🧩
 
 ### 🤝 Rules
 - [그라운드 룰]() ⛳️
