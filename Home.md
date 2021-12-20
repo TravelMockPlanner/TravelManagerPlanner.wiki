@@ -5,9 +5,9 @@
 
 # 👨‍👩‍👦‍👦 TMP 팀원 소개
 
-| [최인제](https://github.com/injeChoi)                | [장호진](https://github.com/change-challenge)                | [김현지](https://github.com/Eunryu)                | [윤대성](https://github.com/YoonDaeSung)                |
+| [장호진](https://github.com/change-challenge)                | [김현지](https://github.com/Eunryu)                | [윤대성](https://github.com/YoonDaeSung)                |
 | ------------------------------------------------------- | -------------------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------- |
-| <img src="https://github.com/injeChoi.png" width="100"> | <img src="https://github.com/change-challenge.png" width="100"> | <img src="https://github.com/Eunryu.png" width="100"> | <img src="https://github.com/YoonDaeSung.png" width="100"> |
+| <img src="https://github.com/change-challenge.png" width="100"> | <img src="https://github.com/Eunryu.png" width="100"> | <img src="https://github.com/YoonDaeSung.png" width="100"> |
 
 <br>
 
