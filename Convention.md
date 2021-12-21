@@ -61,10 +61,7 @@
 ```
 <br><br>
 
-## 4. 린트 
-<br><br>
-
-## 5. Issue & PR 
+## 4. Issue & PR 
 
 ### Issue
 
@@ -100,7 +97,7 @@
 ```
 <br><br>
 
-## 6. 칸반보드(MileStone), 이슈 등록 정리, PR 정리
+## 5. 칸반보드(MileStone), 이슈 등록 정리, PR 정리
 
 1. 칸반 보드는 milestone(Sprint) 단위로 관리한다.
 2. PR과 issue는 반드시 1:1 매핑
@@ -113,7 +110,7 @@
 6. PR 날릴 때 closes 예약어 사용하기 (merge되는 issue가 Done 컬럼으로 이동 자동화)
 <br><br>
 
-## 7. Git Flow
+## 6. Git Flow
 ### upstream/main
 - 배포 단계 코드의 브랜치
 
@@ -128,7 +125,7 @@
 - `e.g. feat/#237`
 <br><br>
 
-## 8. 라벨링
+## 7. 라벨링
 
 <blockquote>
 
