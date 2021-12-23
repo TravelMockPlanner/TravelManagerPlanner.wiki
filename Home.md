@@ -5,9 +5,11 @@
 
 # 👨‍👩‍👦‍👦 TMP 팀원 소개
 
-| [장호진](https://github.com/change-challenge)                | [김현지](https://github.com/Eunryu)                | [윤대성](https://github.com/YoonDaeSung)                |
-| -------------------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------- |
-| <img src="https://github.com/change-challenge.png" width="100"> | <img src="https://github.com/Eunryu.png" width="100"> | <img src="https://github.com/YoonDaeSung.png" width="100"> |
+| [윤대성](https://github.com/YoonDaeSung)                | [김현지](https://github.com/Eunryu)                | [신의연](https://https://github.com/ScutiUY)                | [장호진](https://github.com/change-challenge)                |
+| -------------------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- |
+| <img src="https://github.com/YoonDaeSung.png" width="100"> | <img src="https://github.com/Eunryu.png" width="100"> | <img src="https://github.com/ScutiUY.png" width="100"> | <img src="https://github.com/change-challenge.png" width="100"> |
+
+
 
 <br>
 
