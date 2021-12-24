@@ -19,9 +19,7 @@
     - ex) button_login_on.png, button_login_off.png
 - SnapKit 사용중에 속성은 왼쪽: left, 오른쪽: right 명칭으로 사용하기
 - Storyboard ID는 'Controller'를 제외한 네이밍
-<br>
-ex) MainViewController -> MainView
-
+    - ex) MainViewController -> MainView
 <br><br>
 
 ## 2. **폴더 구조 - MVVM 구조**
