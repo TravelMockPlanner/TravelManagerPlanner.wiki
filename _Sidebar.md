@@ -24,7 +24,7 @@
 - etc
 
 ### ✏️ 스프린트 회의록
-- 1주차 [https://github.com/TravelMockPlanner/TravelMockPlanner.wiki.git]
+- 1주차 (https://github.com/TravelMockPlanner/TravelMockPlanner.wiki.git)
 
 ### 💬 Reviews
 - etc
