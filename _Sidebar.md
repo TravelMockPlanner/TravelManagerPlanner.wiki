@@ -23,6 +23,9 @@
 ### 👨‍👩‍👦‍👦 Meetings
 - etc
 
+### ✏️ 스프린트 회의록
+- etc
+
 ### 💬 Reviews
 - etc
 
