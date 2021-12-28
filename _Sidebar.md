@@ -34,7 +34,7 @@
 <summary>1 주차</summary>
 <div markdown="1">
 
-- [1일차]()<br>
+- [1일차](https://github.com/TravelMockPlanner/TravelMockPlanner/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98---12-26)<br>
 - [2일차]()<br>
 - [3일차]()<br>
 - [4일차]()<br>
