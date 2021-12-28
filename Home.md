@@ -1,4 +1,4 @@
-# 여행 계획 목업 TMP (Travel Mock Planner) 
+# 여행 계획 매니저 TMP (Travel Manager Planner) 
 
 > TMP 팀의 Wiki입니다 🤓 <br>
 > 개발기간: ????.?? ~ ????.??
