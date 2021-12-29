@@ -18,8 +18,8 @@
 - 이미지 이름은 '형태_의미_상태' 순서
     - ex) button_login_on.png, button_login_off.png
 - SnapKit 사용중에 속성은 왼쪽: left, 오른쪽: right 명칭으로 사용하기
-- Storyboard ID는 'Controller'를 제외한 네이밍
-    - ex) MainViewController -> MainView
+- Storyboard ID는 'Controller'를 제외하여 SB를 붙인 네이밍
+    - ex) MainViewController -> MainViewSB
 <br><br>
 
 ## 2. **폴더 구조 - MVVM 구조**
