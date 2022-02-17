@@ -12,9 +12,6 @@
 - [컨벤션](https://github.com/TravelMockPlanner/TravelMockPlanner/wiki/Convention) 📐
 - [개발 문화](https://github.com/TravelMockPlanner/TravelMockPlanner/wiki/%EA%B0%9C%EB%B0%9C%EB%AC%B8%ED%99%94) 🗣
 
-### 👨‍👩‍👦‍👦 Meetings
-- etc
-
 ### ✏️ 스프린트 회의록
 - [1주차](https://github.com/TravelMockPlanner/TravelMockPlanner/wiki/스프린트-1주차-회의---12-26)
 - [2주차](https://github.com/TravelMockPlanner/TravelManagerPlanner/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98-01-03)
