@@ -1,1 +1,1 @@
-👩🏻‍💻 당신의 여행계획을 책임지는 TMP(Travel Manager Planner)👨🏼‍💻
+👩🏻‍💻 당신의 여행 계획을 책임지는 TMP(Travel Manager Planner)👨🏼‍💻
