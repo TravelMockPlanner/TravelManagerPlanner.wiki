@@ -22,6 +22,8 @@
 <br>
 
 ### ☄️ 이슈 관리
+
+### 1주차
 |주차|이슈링크      |담당자|
 |---|-----------------|-----|
 |`1주차`|[[FE] 목적지 디테일 뷰, 날짜별 여행 리스트 구현(장바구니, 내 여행 리스트)](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/11)|신의연|
@@ -32,6 +34,7 @@
 
 <br>
 
+### 2주차
 |주차|이슈링크      |담당자|
 |---|-----------------|-----|
 |`2주차`|[여행지 DetailView ViewModel, Model 구성](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/90)|신의연|
@@ -44,6 +47,15 @@
 |`2주차`|[리뷰작성 UI 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/21)|장호진|
 |`2주차`|[Community UI 수정](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/104)|장호진|
 
-
+### 3주차
+|주차|이슈링크      |담당자|
+|---|-----------------|-----|
+|`3주차`|[JourneyList API 작업](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/24)|신의연|
+|`3주차`|[여행 리스트 (장바구니, 플랜 리스트) View + VM 만들기](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/93)|신의연|
+|`3주차`|[공통 상수인 GlobalConstants 생성 및 수정](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/18)|신의연|
+|`3주차`|[DestiSearchView 비즈니스 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/42)|윤대성|
+|`3주차`|[RecommendedView 화면, 비즈니스 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/63)|윤대성|
+|`3주차`|[Review UI 수정](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/105)|장호진|
+|`3주차`|[Community Model API 연결](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/106)|장호진|
 
 
