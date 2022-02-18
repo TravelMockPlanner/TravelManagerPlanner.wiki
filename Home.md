@@ -1,9 +1,12 @@
-# 여행 계획 매니저 TMP (Travel Manager Planner) 
+# TMP (Travel Mannager Planner)
 
-> TMP 팀의 Wiki입니다 🤓 <br>
-> 개발기간: 2021.12 ~ 2022.02 (6주간)
+![TMP로고2](https://user-images.githubusercontent.com/59588256/154623039-443ae0d9-3996-4ec3-90c0-45068b9dc75a.png)
 
-### 👨‍👩‍👦‍👦 TMP 팀원 소개
+> TMP 팀의 위키입니다. 😃 <br>
+> 질문과 피드백은 언제나 환영입니다. 😄
+> 개발기간: **2021.12 ~ 2022.02** (6주간)
+
+## 👨‍👩‍👦‍👦 TMP 팀원 소개
 
 | [윤대성](https://github.com/YoonDaeSung)                | [김현지](https://github.com/Eunryu)                | [신의연](https://github.com/ScutiUY)                | [장호진](https://github.com/change-challenge)                |
 | -------------------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- |
@@ -13,7 +16,7 @@
 
 <br>
 
-### 🗓 스프린트 회의
+## 🗓 스프린트 회의
 |1주차|2주차|3주차|4주차|5주차|6주차|
 |---|---|---|---|---|---|
 |[12/26](https://github.com/TravelMockPlanner/TravelManagerPlanner/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98---12-26)|[01/03](https://github.com/TravelMockPlanner/TravelManagerPlanner/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98-01-03)|[01/10](https://github.com/TravelMockPlanner/TravelManagerPlanner/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98-01-10)|[01/17](https://github.com/TravelMockPlanner/TravelManagerPlanner/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98-0117)|[01/24]()|[01/31]()|
