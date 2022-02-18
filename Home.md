@@ -72,3 +72,14 @@
 |`4주차`|[Review Model API 연결](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/108)|장호진|
 |`4주차`|[Review MVVM 구성](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/109)|장호진|
 |`4주차`|[CommunityVC MVVM패턴적용](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/50)|장호진|
+
+
+### 5주차
+|주차|이슈링크      |담당자|
+|---|-----------------|-----|
+|`5주차`|[여행 최종 결정 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/98)|신의연|
+|`5주차`|[RecommendedView API 통신 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/99)|윤대성|
+|`5주차`|[HomTabViewModel 세분화 수정](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/100)|윤대성|
+|`5주차`|[DetaileSettingView 비즈니스 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/101)|윤대성|
+|`5주차`|[Review API 호출](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/110)|장호진|
+|`5주차`|[Review 이미지 resize 및 이미지 API호출 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/111)|장호진|
