@@ -5,7 +5,7 @@
 </div>
 
 > TMP 팀의 위키입니다. 😃 <br>
-> 질문과 피드백은 언제나 환영입니다. 😄
+> 질문과 피드백은 언제나 환영입니다. 😄 <br>
 > 개발기간: **2021.12 ~ 2022.02** (6주간)
 
 ## 👨‍👩‍👦‍👦 TMP 팀원 소개
@@ -14,9 +14,11 @@
 | -------------------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- |
 | <img src="https://github.com/YoonDaeSung.png" width="100"> | <img src="https://github.com/Eunryu.png" width="100"> | <img src="https://github.com/ScutiUY.png" width="100"> | <img src="https://github.com/change-challenge.png" width="100"> |
 
-
-
 <br>
+
+***
+
+
 
 ## 🗓 스프린트 회의
 |1주차|2주차|3주차|4주차|5주차|6주차|
@@ -36,8 +38,6 @@
 |`1주차`|[ThemeView 화면 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/16)|윤대성|
 |`1주차`|[커뮤니티 UI 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/17)|장호진|
 
-
-<br>
 
 ### 2주차
 |주차|이슈링크      |담당자|
