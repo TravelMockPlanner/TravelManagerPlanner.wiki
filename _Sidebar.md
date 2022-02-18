@@ -5,7 +5,7 @@
 - [API](http://cutely93.cafe24.com:16804/apis/apiMain.pi?api) 🔗
 - [유스케이스]() 💡
 - [ERD](https://github.com/TravelMockPlanner/TravelMockPlanner/wiki/ERD) 🧩
-- [Backlog](https://snapdragon-mulberry-c76.notion.site/fc3056f6e4574b05becdf3726497a2cb?v=9ca0fb56823e450793f8f92508ef8e6d) 📚
+- [Backlog](https://docs.google.com/spreadsheets/d/11MPDtI2nFTOSI0-z9E4vZeNgcqIc2FRcCgWp6k8-NDs/edit?usp=sharing) 📚
 - [이슈관리](https://github.com/TravelMockPlanner/TravelManagerPlanner/wiki/%EC%9D%B4%EC%8A%88%EA%B4%80%EB%A6%AC) ☄️
 
 
