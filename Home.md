@@ -17,3 +17,30 @@
 |1주차|2주차|3주차|4주차|5주차|6주차|
 |---|---|---|---|---|---|
 |[12/26](https://github.com/TravelMockPlanner/TravelManagerPlanner/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98---12-26)|[01/03](https://github.com/TravelMockPlanner/TravelManagerPlanner/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98-01-03)|[01/10](https://github.com/TravelMockPlanner/TravelManagerPlanner/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98-01-10)|[01/17](https://github.com/TravelMockPlanner/TravelManagerPlanner/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98-0117)|[01/24]()|[01/31]()|
+
+
+<br>
+
+### ☄️ 이슈 관리
+|주차|이슈링크      |담당자|
+|---|-----------------|-----|
+|`1주차`|[[FE] 목적지 디테일 뷰, 날짜별 여행 리스트 구현(장바구니, 내 여행 리스트)](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/11)|신의연|
+|`1주차`|[[FE]Mother NavigationController와 TabbarController 추가](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/14)|신의연|
+|`1주차`|[ThemeView 화면 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/16)|윤대성|
+|`1주차`|[커뮤니티 UI 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/17)|장호진|
+
+
+<br>
+
+|주차|이슈링크      |담당자|
+|---|-----------------|-----|
+|`2주차`|[여행지 DetailView ViewModel, Model 구성](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/90)|신의연|
+|`2주차`|[ThemeView 화면 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/16)|윤대성|
+|`2주차`|[ThemeView 화면 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/16)|윤대성|
+|`2주차`|[ThemeView 화면 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/16)|윤대성|
+|`2주차`|[ThemeView 화면 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/16)|윤대성|
+|`2주차`|[Community UI 수정](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/104)|장호진|
+
+
+
+
