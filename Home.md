@@ -3,7 +3,7 @@
 > TMP 팀의 Wiki입니다 🤓 <br>
 > 개발기간: 2021.12 ~ 2022.02 (6주간)
 
-# 👨‍👩‍👦‍👦 TMP 팀원 소개
+### 👨‍👩‍👦‍👦 TMP 팀원 소개
 
 | [윤대성](https://github.com/YoonDaeSung)                | [김현지](https://github.com/Eunryu)                | [신의연](https://github.com/ScutiUY)                | [장호진](https://github.com/change-challenge)                |
 | -------------------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- |
@@ -35,10 +35,13 @@
 |주차|이슈링크      |담당자|
 |---|-----------------|-----|
 |`2주차`|[여행지 DetailView ViewModel, Model 구성](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/90)|신의연|
-|`2주차`|[ThemeView 화면 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/16)|윤대성|
-|`2주차`|[ThemeView 화면 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/16)|윤대성|
-|`2주차`|[ThemeView 화면 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/16)|윤대성|
-|`2주차`|[ThemeView 화면 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/16)|윤대성|
+|`2주차`|[Detail Scene Model 구성](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/15)|신의연|
+|`2주차`|[공통 상수인 GlobalConstants 생성 및 수정](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/18)|신의연|
+|`2주차`|[로그인, 회원가입 MVVM Model로 전환](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/19)|신의연|
+|`2주차`|[로그인, 회원가입 화면 구성](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/91)|신의연|
+|`2주차`|[DetaileSettingView 화면 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/20)|윤대성|
+|`2주차`|[DestiSearchView 화면 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/22)|윤대성|
+|`2주차`|[리뷰작성 UI 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/21)|장호진|
 |`2주차`|[Community UI 수정](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/104)|장호진|
 
 
