@@ -59,3 +59,15 @@
 |`3주차`|[Community Model API 연결](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/106)|장호진|
 
 
+### 4주차
+|주차|이슈링크      |담당자|
+|---|-----------------|-----|
+|`4주차`|[DestinationDetail API, JourneyList API 수정](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/40)|신의연|
+|`4주차`|[공통 API 작업](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/29)|신의연|
+|`4주차`|[HomeTab Repository 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/92)|윤대성|
+|`4주차`|[RecommendedView 달력화면 수정](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/95)|윤대성|
+|`4주차`|[RecommendedView 수정작업](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/96)|윤대성|
+|`4주차`|[Community MVVM 구성](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/107)|장호진|
+|`4주차`|[Review Model API 연결](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/108)|장호진|
+|`4주차`|[Review Model API 연결](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/108)|장호진|
+|`4주차`|[Review Model API 연결](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/108)|장호진|
