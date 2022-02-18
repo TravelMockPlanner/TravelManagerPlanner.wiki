@@ -1,4 +1,4 @@
-# TMP (Travel Mannager Planner) ✈️
+# TMP (Travel Mannager Planner) 🛫
 
 <div align="center">
 <img src="https://user-images.githubusercontent.com/59588256/154623223-f05269e8-22a8-4206-823a-159deb7744b3.png" />
