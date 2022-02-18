@@ -22,7 +22,5 @@
 - [5주차]()
 - [6주차]()
 
-### 💬 Reviews
-- etc
 </div>
 </details>
