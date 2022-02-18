@@ -83,3 +83,15 @@
 |`5주차`|[DetaileSettingView 비즈니스 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/101)|윤대성|
 |`5주차`|[Review API 호출](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/110)|장호진|
 |`5주차`|[Review 이미지 resize 및 이미지 API호출 구현](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/111)|장호진|
+
+
+### 6주차
+|주차|이슈링크      |담당자|
+|---|-----------------|-----|
+|`6주차`|[[고도화] 스태틱 String 데이터 Localization](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/114)|신의연|
+|`6주차`|[[고도화] SignIn signUp 비밀번호 암호화](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/115)|신의연|
+|`6주차`|[MyPage](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/97)|신의연|
+|`6주차`|[DetaileSettingView 수정 작업](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/102)|윤대성|
+|`6주차`|[RecommendedView Calendar 수정 작업](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/103)|윤대성|
+|`6주차`|[Community 수정작업](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/112)|장호진|
+|`6주차`|[Review 수정작업](https://github.com/TravelMockPlanner/TravelManagerPlanner/issues/113)|장호진|
