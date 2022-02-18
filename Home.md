@@ -1,6 +1,8 @@
 # TMP (Travel Mannager Planner)
 
-![TMP로고2](https://user-images.githubusercontent.com/59588256/154623039-443ae0d9-3996-4ec3-90c0-45068b9dc75a.png)
+<div align="center">
+<img src="https://user-images.githubusercontent.com/59588256/154623223-f05269e8-22a8-4206-823a-159deb7744b3.png" />
+</div>
 
 > TMP 팀의 위키입니다. 😃 <br>
 > 질문과 피드백은 언제나 환영입니다. 😄
