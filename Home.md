@@ -1,7 +1,7 @@
 # 🛫 TMP (Travel Mannager Planner) 
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/59588256/154623223-f05269e8-22a8-4206-823a-159deb7744b3.png" />
+<img src = "https://user-images.githubusercontent.com/59588256/154836068-bd7efce0-bed9-4d7d-a76e-0b2e64ca0e27.png" width="40%" height="40%">
 </div>
 
 
