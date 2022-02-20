@@ -3,6 +3,8 @@
 <div align="center">
 <img src="https://user-images.githubusercontent.com/59588256/154623223-f05269e8-22a8-4206-823a-159deb7744b3.png" />
 </div>
+![Uploading App Icons - App Store@2x.png…]()
+
 
 > TMP 팀의 위키입니다. 😃 <br>
 > 질문과 피드백은 언제나 환영입니다. 😄 <br>
