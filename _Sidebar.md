@@ -1,7 +1,7 @@
 ### 🏠 [Home](https://github.com/TravelMockPlanner/TravelMockPlanner/wiki)
 
 ### 📔 Projects
-- [디자인](https://ovenapp.io/project/QGyuMbmzMUu3tdLfdhRGcc6fnHiwDMcw#OsR1p) 🎨
+- [디자인](https://www.figma.com/file/PJK13NteA1hE6upqnM9Wdt/Untitled?node-id=0%3A1) 🎨
 - [API](http://cutely93.cafe24.com:16804/apis/apiMain.pi?api) 🔗
 - [ERD](https://github.com/TravelMockPlanner/TravelMockPlanner/wiki/ERD) 🧩
 - [Backlog](https://docs.google.com/spreadsheets/d/11MPDtI2nFTOSI0-z9E4vZeNgcqIc2FRcCgWp6k8-NDs/edit?usp=sharing) 📚
